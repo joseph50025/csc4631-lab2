@@ -1,1 +1,1 @@
-Team lead: Alice
+Team lead: Lazarous 
